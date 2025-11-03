@@ -1,0 +1,33 @@
+☕ Coffee
+
+Cappuccino — ₱120
+
+Hot Milk — ₱120
+
+Coffee Ice Cream — ₱120
+
+Mocha — ₱120
+
+Espresso — ₱100
+
+Latte — ₱120
+
+🥪 Food
+
+Egg Sandwich — ₱120
+
+Ham Sandwich — ₱140
+
+Special Prawn Sandwich — ₱180
+
+Avocado Toast — ₱150
+
+Chocolate Croissant — ₱100
+
+🍰 Dessert
+
+Golden Crispy Waffle — ₱120
+
+Chocolate Cake — ₱150
+
+Tiramisu Cake — ₱180
